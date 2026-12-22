@@ -1,0 +1,28 @@
+.link {
+  color: var(--folio-color-accent);
+  font-family: var(--folio-font-sans);
+  font-size: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+  cursor: pointer;
+  outline: none;
+  transition: color var(--folio-duration-fast) var(--folio-ease-standard);
+}
+
+.link[data-hovered] {
+  color: var(--folio-color-accent-hover);
+}
+
+.link[data-pressed] {
+  color: var(--folio-color-accent-active);
+}
+
+.link[data-focus-visible] {
+  border-radius: var(--folio-radius-sm);
+  box-shadow: var(--folio-focus-ring);
+}
+
+.link[data-disabled] {
+  opacity: 0.45;
+  cursor: not-allowed;
+}

@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=IBM+Plex+Mono:wght@400;500&display=swap');
+@import './tokens/tokens.css';
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--folio-font-sans);
+  font-size: var(--folio-font-size-md);
+  line-height: var(--folio-line-height-normal);
+  color: var(--folio-color-fg);
+  background: var(--folio-color-bg);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+.folio-root {
+  min-height: 100%;
+  color: var(--folio-color-fg);
+  background: var(--folio-color-bg);
+}

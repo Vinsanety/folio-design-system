@@ -1,0 +1,52 @@
+.switch {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--folio-space-2);
+  font-family: var(--folio-font-sans);
+  font-size: var(--folio-font-size-sm);
+  color: var(--folio-color-fg);
+  cursor: pointer;
+}
+
+.switch[data-disabled] {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.track {
+  position: relative;
+  width: 2.5rem;
+  height: 1.5rem;
+  flex-shrink: 0;
+  border-radius: var(--folio-radius-full);
+  background: var(--folio-color-border);
+  transition: background-color var(--folio-duration-fast) var(--folio-ease-standard);
+}
+
+.switch[data-selected] .track {
+  background: var(--folio-color-accent);
+}
+
+.switch[data-focus-visible] .track {
+  box-shadow: var(--folio-focus-ring);
+}
+
+.thumb {
+  position: absolute;
+  top: 0.125rem;
+  left: 0.125rem;
+  width: 1.25rem;
+  height: 1.25rem;
+  border-radius: var(--folio-radius-full);
+  background: var(--folio-color-surface);
+  border: 1px solid var(--folio-color-border);
+  transition: transform var(--folio-duration-fast) var(--folio-ease-standard);
+}
+
+.switch[data-selected] .thumb {
+  transform: translateX(1rem);
+}
+
+.label {
+  line-height: var(--folio-line-height-normal);
+}

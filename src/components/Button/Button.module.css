@@ -1,0 +1,140 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--folio-space-2);
+  box-sizing: border-box;
+  margin: 0;
+  border: 1px solid transparent;
+  border-radius: var(--folio-radius-control);
+  font-family: var(--folio-font-sans);
+  font-weight: var(--folio-font-weight-medium);
+  line-height: var(--folio-line-height-tight);
+  letter-spacing: var(--folio-letter-spacing-tight);
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    background-color var(--folio-duration-fast) var(--folio-ease-standard),
+    border-color var(--folio-duration-fast) var(--folio-ease-standard),
+    color var(--folio-duration-fast) var(--folio-ease-standard),
+    opacity var(--folio-duration-fast) var(--folio-ease-standard);
+  outline: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.label {
+  display: inline-flex;
+  align-items: center;
+}
+
+.button :where(svg) {
+  flex-shrink: 0;
+  width: 1em;
+  height: 1em;
+}
+
+.spinner {
+  box-sizing: border-box;
+  width: 1em;
+  height: 1em;
+  border: 1.5px solid currentColor;
+  border-right-color: transparent;
+  border-radius: 50%;
+  animation: folio-button-spin 0.7s linear infinite;
+}
+
+@keyframes folio-button-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.button[data-focus-visible] {
+  box-shadow: var(--folio-focus-ring);
+}
+
+/* Disabled: muted ink + reduced affordance, not color alone */
+.button[data-disabled] {
+  opacity: 0.45;
+  cursor: not-allowed;
+  filter: grayscale(0.35);
+}
+
+.button[data-pending] {
+  cursor: progress;
+}
+
+/* Size: S / M / L */
+.sm {
+  min-height: var(--folio-control-height-sm);
+  padding-inline: var(--folio-control-padding-x-sm);
+  font-size: var(--folio-font-size-sm);
+}
+
+.md {
+  min-height: var(--folio-control-height-md);
+  padding-inline: var(--folio-control-padding-x-md);
+  font-size: var(--folio-font-size-sm);
+}
+
+.lg {
+  min-height: var(--folio-control-height-lg);
+  padding-inline: var(--folio-control-padding-x-lg);
+  font-size: var(--folio-font-size-md);
+}
+
+/* Variants: primary | secondary | ghost | destructive */
+.primary {
+  background: var(--folio-color-accent);
+  color: var(--folio-color-fg-inverse);
+}
+
+.primary[data-hovered]:not([data-disabled]):not([data-pending]) {
+  background: var(--folio-color-accent-hover);
+}
+
+.primary[data-pressed]:not([data-disabled]):not([data-pending]) {
+  background: var(--folio-color-accent-active);
+}
+
+.secondary {
+  background: var(--folio-color-surface);
+  border-color: var(--folio-color-fg);
+  color: var(--folio-color-fg);
+}
+
+.secondary[data-hovered]:not([data-disabled]):not([data-pending]) {
+  background: var(--folio-color-bg-subtle);
+}
+
+.secondary[data-pressed]:not([data-disabled]):not([data-pending]) {
+  background: var(--folio-color-surface-subtle);
+}
+
+.ghost {
+  background: transparent;
+  border-color: transparent;
+  color: var(--folio-color-fg);
+}
+
+.ghost[data-hovered]:not([data-disabled]):not([data-pending]) {
+  background: var(--folio-color-surface-subtle);
+}
+
+.ghost[data-pressed]:not([data-disabled]):not([data-pending]) {
+  background: var(--folio-color-border);
+}
+
+.destructive {
+  background: var(--folio-color-danger);
+  color: var(--folio-color-fg-inverse);
+}
+
+.destructive[data-hovered]:not([data-disabled]):not([data-pending]) {
+  background: var(--folio-color-danger-hover);
+}
+
+.destructive[data-pressed]:not([data-disabled]):not([data-pending]) {
+  background: var(--folio-color-danger-hover);
+  filter: brightness(0.92);
+}

@@ -1,0 +1,51 @@
+.checkbox {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: var(--folio-space-2);
+  font-family: var(--folio-font-sans);
+  font-size: var(--folio-font-size-sm);
+  color: var(--folio-color-fg);
+  cursor: pointer;
+}
+
+.checkbox[data-disabled] {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.box {
+  box-sizing: border-box;
+  width: 1.125rem;
+  height: 1.125rem;
+  margin-top: 0.1rem;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border: 1.5px solid var(--folio-color-border-control);
+  border-radius: var(--folio-radius-none);
+  background: var(--folio-color-surface);
+  transition:
+    background-color var(--folio-duration-fast) var(--folio-ease-standard),
+    border-color var(--folio-duration-fast) var(--folio-ease-standard),
+    box-shadow var(--folio-duration-fast) var(--folio-ease-standard);
+}
+
+.checkbox[data-selected] .box,
+.checkbox[data-indeterminate] .box {
+  background: var(--folio-color-accent);
+  border-color: var(--folio-color-accent);
+  color: var(--folio-color-fg-inverse);
+}
+
+.checkbox[data-focus-visible] .box {
+  box-shadow: var(--folio-focus-ring);
+}
+
+.icon {
+  width: 0.75rem;
+  height: 0.75rem;
+}
+
+.label {
+  line-height: var(--folio-line-height-normal);
+}

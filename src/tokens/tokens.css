@@ -1,0 +1,175 @@
+/**
+ * Folio Design System tokens
+ * Sourced from FOLIO DS (Figma, view-only prototype read)
+ * https://www.figma.com/design/4B8z2kPPKpDzyjZ9tv5zfI/FOLIO-DS
+ *
+ * POV: Warm paper, dark ink, and a restrained burgundy accent.
+ * Elevation: surface contrast and borders, not shadows.
+ * Typeface: Inter
+ */
+
+:root,
+[data-folio-theme='light'] {
+  /* Neutrals (light) — sampled from FOLIO DS Buttons · Light */
+  --folio-color-bg: #f6f1ea;
+  --folio-color-surface: #ffffff;
+  --folio-color-surface-subtle: #ece5da;
+  --folio-color-fg: #1a1714;
+  --folio-color-fg-secondary: #5c554c;
+  --folio-color-fg-tertiary: #8a8277;
+  --folio-color-fg-muted: #6b6358;
+  --folio-color-border: #d0c8bb;
+  --folio-color-border-strong: #c4baa8;
+  --folio-color-border-control: #c4baa8;
+
+  /* Accent (burgundy) — primary fill #62172A from live preview */
+  --folio-color-accent: #62172a;
+  --folio-color-accent-hover: #4e1221;
+  --folio-color-accent-tint: #eee0e4;
+  --folio-color-accent-text: #62172a;
+
+  /* Status */
+  --folio-color-success: #2f6b4f;
+  --folio-color-success-tint: #e6f2eb;
+  --folio-color-warning: #b7791f;
+  --folio-color-warning-tint: #f7e9cc;
+  --folio-color-danger: #b3261e;
+  --folio-color-danger-tint: #f8e4e1;
+  --folio-color-danger-hover: #961f18;
+  --folio-color-info: #2c5c7a;
+  --folio-color-info-tint: #e4eef5;
+
+  /* Semantic aliases used by components */
+  --folio-color-bg-subtle: var(--folio-color-surface-subtle);
+  --folio-color-bg-muted: var(--folio-color-surface-subtle);
+  --folio-color-bg-inverse: #14110f;
+  --folio-color-fg-inverse: #f2ede4;
+  --folio-color-focus: var(--folio-color-accent);
+  --folio-color-accent-active: var(--folio-color-accent-hover);
+
+  /* Spacing: space/4 … space/96 */
+  --folio-space-0: 0;
+  --folio-space-1: 0.25rem; /* 4 */
+  --folio-space-2: 0.5rem; /* 8 */
+  --folio-space-3: 0.75rem; /* 12 */
+  --folio-space-4: 1rem; /* 16 */
+  --folio-space-6: 1.5rem; /* 24 */
+  --folio-space-8: 2rem; /* 32 */
+  --folio-space-12: 3rem; /* 48 */
+  --folio-space-16: 4rem; /* 64 */
+  --folio-space-24: 6rem; /* 96 */
+  --folio-space-0-5: 0.125rem;
+  --folio-space-1-5: 0.375rem;
+  --folio-space-2-5: 0.625rem;
+  --folio-space-5: 1.25rem;
+  --folio-space-10: 2.5rem;
+
+  /* Radius: default sharp; round only when needed */
+  --folio-radius-none: 0;
+  --folio-radius-sm: 0.125rem; /* 2 */
+  --folio-radius-md: 0.25rem; /* 4 */
+  --folio-radius-lg: 0.5rem; /* 8 */
+  --folio-radius-xl: 0.5rem;
+  --folio-radius-full: 9999px;
+  --folio-radius-control: var(--folio-radius-none);
+
+  /* Typography: Inter */
+  --folio-font-sans: 'Inter', 'Segoe UI', system-ui, sans-serif;
+  --folio-font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+  --folio-font-size-display: 4rem;
+  --folio-font-size-h1: 2.75rem;
+  --folio-font-size-h2: 2rem;
+  --folio-font-size-h3: 1.5rem;
+  --folio-font-size-h4: 1.125rem;
+  --folio-font-size-body-l: 1.125rem;
+  --folio-font-size-md: 1rem;
+  --folio-font-size-sm: 0.875rem;
+  --folio-font-size-xs: 0.75rem;
+  --folio-font-size-lg: var(--folio-font-size-h4);
+  --folio-font-size-xl: var(--folio-font-size-h3);
+  --folio-font-size-2xl: var(--folio-font-size-h2);
+  --folio-font-weight-regular: 400;
+  --folio-font-weight-medium: 500;
+  --folio-font-weight-semibold: 600;
+  --folio-font-weight-extrabold: 800;
+  --folio-line-height-display: 4rem;
+  --folio-line-height-h1: 3rem;
+  --folio-line-height-h2: 2.25rem;
+  --folio-line-height-h3: 1.75rem;
+  --folio-line-height-h4: 1.5rem;
+  --folio-line-height-body-l: 1.75rem;
+  --folio-line-height-normal: 1.5rem;
+  --folio-line-height-tight: 1.25rem;
+  --folio-letter-spacing-tight: -0.02em;
+
+  /* Controls */
+  --folio-control-height-sm: 2rem;
+  --folio-control-height-md: 2.5rem;
+  --folio-control-height-lg: 3rem;
+  --folio-control-padding-x-sm: var(--folio-space-2-5);
+  --folio-control-padding-x-md: var(--folio-space-3);
+  --folio-control-padding-x-lg: var(--folio-space-4);
+
+  /*
+   * Elevation (Foundations / Elevation)
+   * Depth via surface + border weight. No drop shadows.
+   * L1 Base: canvas + 1px default border
+   * L2 Raised: surface + 1px default border
+   * L3 Emphasized: surface + 2px strong border
+   */
+  --folio-elevation-1-bg: var(--folio-color-bg);
+  --folio-elevation-1-border: var(--folio-color-border);
+  --folio-elevation-1-border-width: 1px;
+  --folio-elevation-2-bg: var(--folio-color-surface);
+  --folio-elevation-2-border: var(--folio-color-border);
+  --folio-elevation-2-border-width: 1px;
+  --folio-elevation-3-bg: var(--folio-color-surface);
+  --folio-elevation-3-border: var(--folio-color-border-strong);
+  --folio-elevation-3-border-width: 2px;
+
+  --folio-shadow-sm: none;
+  --folio-shadow-md: none;
+  --folio-focus-ring: 0 0 0 2px var(--folio-color-surface), 0 0 0 4px var(--folio-color-accent);
+
+  --folio-duration-fast: 120ms;
+  --folio-duration-normal: 180ms;
+  --folio-ease-standard: cubic-bezier(0.2, 0, 0, 1);
+}
+
+[data-folio-theme='dark'] {
+  --folio-color-bg: #14110f;
+  --folio-color-surface: #1d1916;
+  --folio-color-surface-subtle: #26211d;
+  --folio-color-fg: #f2ede4;
+  --folio-color-fg-secondary: #b5ada0;
+  --folio-color-fg-tertiary: #857d71;
+  --folio-color-fg-muted: #a69d90;
+  --folio-color-border: #3a332c;
+  --folio-color-border-strong: #594e43;
+  --folio-color-border-control: #594e43;
+
+  --folio-color-accent: #c65a6e;
+  --folio-color-accent-hover: #d97486;
+  --folio-color-accent-tint: #382128;
+  --folio-color-accent-text: #ef8ea0;
+
+  --folio-color-success: #84c5a3;
+  --folio-color-success-tint: #20362a;
+  --folio-color-warning: #e3af68;
+  --folio-color-warning-tint: #392b18;
+  --folio-color-danger: #ff978f;
+  --folio-color-danger-tint: #422521;
+  --folio-color-danger-hover: #ffb0aa;
+  --folio-color-info: #8dc4e8;
+  --folio-color-info-tint: #203341;
+
+  --folio-color-bg-subtle: var(--folio-color-surface-subtle);
+  --folio-color-bg-muted: var(--folio-color-surface-subtle);
+  --folio-color-bg-inverse: #f7f3ec;
+  --folio-color-fg-inverse: #1a1714;
+  --folio-color-accent-active: var(--folio-color-accent-hover);
+
+  --folio-elevation-1-bg: var(--folio-color-bg);
+  --folio-elevation-2-bg: var(--folio-color-surface);
+  --folio-elevation-3-bg: var(--folio-color-surface);
+}

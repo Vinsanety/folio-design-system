@@ -1,0 +1,45 @@
+{
+  "name": "folio-design-system",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "oxlint",
+    "preview": "vite preview",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build",
+    "tokens": "node ./scripts/sync-figma-tokens.mjs",
+    "code-connect": "figma connect publish"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "react": "^19.3.1",
+    "react-aria-components": "^1.23.0",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@chromatic-com/storybook": "latest",
+    "@figma/code-connect": "^2.2.0",
+    "@storybook/addon-a11y": "^11.0.5",
+    "@storybook/addon-designs": "^13.0.0",
+    "@storybook/addon-docs": "^11.0.5",
+    "@storybook/addon-vitest": "^11.0.5",
+    "@storybook/react-vite": "^11.0.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "@vitest/browser-playwright": "latest",
+    "@vitest/coverage-v8": "latest",
+    "oxlint": "^1.97.0",
+    "playwright": "latest",
+    "react-docgen": "^8.0.2",
+    "storybook": "^11.0.5",
+    "typescript": "~5.9.0",
+    "vite": "^8.4.3",
+    "vitest": "latest"
+  },
+  "description": "Folio Design System: React Aria components themed from FOLIO Figma DS"
+}
