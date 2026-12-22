@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="title desc">
+  <title id="title">Folio Design System</title>
+  <desc id="desc">Warm paper background with the word Folio in dark ink and a burgundy period.</desc>
+  <rect width="1280" height="420" fill="#f6f1ea"/>
+  <rect x="24" y="24" width="1232" height="372" fill="none" stroke="#d0c8bb" stroke-width="2"/>
+  <text x="72" y="92" fill="#62172a" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="3">DESIGN SYSTEM FOR A PORTFOLIO</text>
+  <text x="66" y="270" fill="#1a1714" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="176" font-weight="800" letter-spacing="-9">Folio<tspan fill="#62172a">.</tspan></text>
+  <text x="74" y="338" fill="#5c554c" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="26">Warm paper, dark ink, and a restrained burgundy accent.</text>
+  <g transform="translate(860 92)">
+    <rect width="68" height="220" fill="#f6f1ea" stroke="#d0c8bb"/>
+    <rect x="68" width="68" height="220" fill="#ffffff" stroke="#d0c8bb"/>
+    <rect x="136" width="68" height="220" fill="#ece5da" stroke="#d0c8bb"/>
+    <rect x="204" width="68" height="220" fill="#1a1714" stroke="#d0c8bb"/>
+    <rect x="272" width="68" height="220" fill="#62172a" stroke="#d0c8bb"/>
+    <text x="0" y="250" fill="#6b6358" font-family="IBM Plex Mono, Menlo, monospace" font-size="14">PAPER</text>
+    <text x="272" y="250" fill="#6b6358" font-family="IBM Plex Mono, Menlo, monospace" font-size="14">#62172A</text>
+  </g>
+</svg>

@@ -10,4 +10,26 @@ export default defineMain({
     '@storybook/addon-designs',
   ],
   framework: '@storybook/react-vite',
+  storySorts: [
+    {
+      order: [
+        'Introduction',
+        'Foundations',
+        ['Colors', 'Typography', 'Spacing', 'Elevation'],
+        'Tokens',
+        [
+          'Overview',
+          'Color',
+          'Spacing',
+          'Radius',
+          'Typography',
+          'Controls',
+          'Elevation',
+          'Motion and focus',
+        ],
+        'Components',
+        ['Button', 'TextField', 'Select', 'Checkbox', 'Switch', 'Link', 'Card'],
+      ],
+    },
+  ],
 });

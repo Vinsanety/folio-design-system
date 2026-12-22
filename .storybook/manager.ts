@@ -2,6 +2,14 @@ import { addons } from 'storybook/manager-api';
 import { create } from 'storybook/theming';
 
 addons.setConfig({
+  layoutCustomisations: {
+    showPanel: (state, defaultValue) => {
+      const storyId = state.storyId ?? '';
+      return storyId === 'introduction--cover' || storyId.startsWith('tokens--')
+        ? false
+        : defaultValue;
+    },
+  },
   theme: create({
     base: 'light',
     brandTitle: 'Folio DS',
